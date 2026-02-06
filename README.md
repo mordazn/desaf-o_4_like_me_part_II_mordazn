@@ -1,4 +1,4 @@
-# Like Me API (Parte II__)
+# Like Me API (Parte II)
 
 API Express para crear, listar, likear y eliminar posts en PostgreSQL.
 
@@ -48,4 +48,5 @@ npm start
 - POST /posts  (body JSON: { "titulo": "...", "img": "...", "descripcion": "..." })
 - PUT /posts/like/:id
 - DELETE /posts/:id
+
 
